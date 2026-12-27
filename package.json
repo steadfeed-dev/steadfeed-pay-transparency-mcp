@@ -1,0 +1,56 @@
+{
+  "name": "steadfeed-pay-transparency-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for AI agents: check job ads for potential pay-transparency issues under US state/city and Canadian provincial laws, extract salary ranges from job listings, and look up pay-transparency posting rules (US, Canada, EU). By Steadfeed.",
+  "main": "src/main.js",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "start": "node src/main.js",
+    "stdio": "node src/stdio.js",
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "pay-transparency",
+    "pay-equity",
+    "salary-range",
+    "job-posting",
+    "hr-compliance",
+    "pay-transparency-laws",
+    "apify",
+    "steadfeed"
+  ],
+  "author": "steadfeed-dev",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "apify": "^3.8.0",
+    "zod": "^3.25.76"
+  },
+  "bin": {
+    "steadfeed-pay-transparency-mcp": "src/stdio.js"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "server.json",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/steadfeed-dev/steadfeed-pay-transparency-mcp.git"
+  },
+  "homepage": "https://github.com/steadfeed-dev/steadfeed-pay-transparency-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/steadfeed-dev/steadfeed-pay-transparency-mcp/issues"
+  },
+  "mcpName": "io.github.steadfeed-dev/steadfeed-pay-transparency-mcp"
+}

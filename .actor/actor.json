@@ -1,0 +1,17 @@
+{
+  "actorSpecification": 1,
+  "name": "pay-transparency-mcp",
+  "title": "Pay Transparency MCP Server",
+  "description": "MCP server for AI agents: check job ads for potential pay-transparency issues under US state and city and Canadian provincial laws, extract salary ranges from job listings, and look up pay-transparency posting rules. By Steadfeed.",
+  "version": "0.1",
+  "buildTag": "latest",
+  "input": "./input_schema.json",
+  "dockerfile": "../Dockerfile",
+  "readme": "../README.md",
+  "usesStandbyMode": true,
+  "webServerMcpPath": "/mcp",
+  "minMemoryMbytes": 256,
+  "maxMemoryMbytes": 512,
+  "defaultMemoryMbytes": 256,
+  "output": "./output_schema.json"
+}
