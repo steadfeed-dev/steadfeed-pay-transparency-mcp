@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.steadfeed-dev/steadfeed-pay-transparency-mcp",
   "title": "Pay Transparency MCP Server",
-  "description": "Check job ads for pay-transparency issues, extract salary ranges, look up US, Canada and EU pay laws.",
+  "description": "Check job ads for pay-transparency issues, extract salary ranges, look up US and Canada pay laws.",
   "version": "0.1.0",
   "websiteUrl": "https://apify.com/steadfeed/pay-transparency-mcp",
   "repository": {
